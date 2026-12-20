@@ -1,0 +1,325 @@
+location,sex,cause_short,measure_std,year,projected_cases,projected_pop,scenario,iso3
+Global,Both,All CKD,Deaths,2024,1018799.1275399978,833480765,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2025,1051999.3801982044,856880406,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2026,1086711.6677095394,880195698,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2027,1124823.964203045,907052461,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2028,1166570.6056538722,940030093,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2029,1209040.4728639938,974130978,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2030,1251880.7550959764,1006770544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2031,1297009.6208319606,1038446983,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2032,1346561.5987735996,1068879545,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2033,1399783.6628872524,1100351166,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2034,1454228.2171767158,1133163533,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2035,1510008.2475649435,1166065738,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2036,1565399.1461950294,1198512079,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2037,1621865.363222943,1229591754,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2038,1680228.5005751664,1259513454,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2039,1736881.601639683,1288095694,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2040,1791909.3811118808,1314802245,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2041,1844505.9983892168,1340070793,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2042,1897372.4028122004,1364308444,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2043,1952346.856054704,1388012651,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2044,2004699.4487571504,1412570342,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2045,2054411.8566551907,1438465667,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2046,2102859.593171526,1465282592,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2047,2155510.7854671115,1493430544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2048,2217152.7362936228,1521576477,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2049,2280218.5427603773,1549275562,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Deaths,2050,2340809.1133343545,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2024,297236872.7638421,833480765,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2025,306480009.8264767,856880406,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2026,315916047.43622947,880195698,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2027,326522476.189724,907052461,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2028,338761546.51158565,940030093,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2029,351216926.6393771,974130978,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2030,363405001.8295143,1006770544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2031,375461751.24955744,1038446983,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2032,387668774.7547264,1068879545,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2033,400619291.91977614,1100351166,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2034,413846687.6376128,1133163533,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2035,427008747.5328543,1166065738,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2036,439935467.24054897,1198512079,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2037,452703431.5675464,1229591754,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2038,465661125.3400202,1259513454,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2039,478254491.8112344,1288095694,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2040,490192209.12541074,1314802245,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2041,501577837.1166113,1340070793,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2042,512718344.7702069,1364308444,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2043,524075456.8021161,1388012651,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2044,535544531.4085856,1412570342,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2045,547017385.5919186,1438465667,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2046,558479085.5733635,1465282592,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2047,570220057.241257,1493430544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2048,582295077.6529013,1521576477,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2049,594363244.6168113,1549275562,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2050,606534236.0460155,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2024,90980.39475509131,833480765,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2025,93919.3371009108,856880406,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2026,96968.07607492222,880195698,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2027,100343.90354298407,907052461,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2028,104105.97138349646,940030093,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2029,107928.59915711122,974130978,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2030,111743.14959218916,1006770544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2031,115655.63910551392,1038446983,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2032,119820.129397642,1068879545,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2033,124273.96510468263,1100351166,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2034,128812.86060585787,1133163533,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2035,133401.13561260013,1166065738,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2036,137934.41217709242,1198512079,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2037,142514.9738638948,1229591754,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2038,147244.67620135978,1259513454,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2039,151845.49715852938,1288095694,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2040,156272.89879080874,1314802245,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2041,160502.9516666969,1340070793,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2042,164714.902037739,1364308444,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2043,169077.17631722338,1388012651,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2044,173327.1376435389,1412570342,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2045,177435.44778478736,1438465667,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2046,181469.1936867252,1465282592,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2047,185732.7439548924,1493430544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2048,190481.7556031707,1521576477,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2049,195300.43886598755,1549275562,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2050,200001.87145212232,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2024,7281697.757147109,833480765,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2025,7507153.394991942,856880406,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2026,7738914.072896052,880195698,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2027,7999189.526858121,907052461,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2028,8297657.554521263,940030093,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2029,8602527.697402716,974130978,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2030,8903221.480653897,1006770544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2031,9205744.74954291,1038446983,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2032,9517806.972203163,1068879545,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2033,9848720.985700076,1100351166,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2034,10187599.093841072,1133163533,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2035,10528733.364852484,1166065738,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2036,10865151.989224052,1198512079,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2037,11199908.246783163,1229591754,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2038,11539388.54214861,1259513454,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2039,11867669.444661109,1288095694,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2040,12180672.49601965,1314802245,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2041,12479121.37632192,1340070793,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2042,12774668.19725806,1364308444,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2043,13079034.671999194,1388012651,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2044,13381147.295385674,1412570342,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2045,13679175.299935663,1438465667,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2046,13975322.344106011,1465282592,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2047,14285054.938878745,1493430544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2048,14617952.60038576,1521576477,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2049,14953479.427300926,1549275562,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2050,15286685.55245478,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2024,357569.0177292088,833480765,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2025,369467.8875504108,856880406,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2026,382023.88595732406,880195698,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2027,395655.5091920904,907052461,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2028,410242.5300044532,940030093,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2029,425082.91538896185,974130978,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2030,440256.56375832425,1006770544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2031,456698.71464135183,1038446983,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2032,475344.722220313,1068879545,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2033,495452.92293256026,1100351166,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2034,516041.5263202923,1133163533,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2035,537368.6618486834,1166065738,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2036,558637.8791276725,1198512079,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2037,580562.0064686243,1229591754,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2038,603363.6968682583,1259513454,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2039,625500.2316110361,1288095694,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2040,647179.8860456127,1314802245,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2041,667912.7955163814,1340070793,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2042,688898.4333462161,1364308444,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2043,710798.7187500531,1388012651,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2044,731256.6822605612,1412570342,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2045,750359.4149408641,1438465667,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2046,768828.084513758,1465282592,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2047,789362.0014108557,1493430544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2048,814405.1974958831,1521576477,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2049,840180.1816752532,1549275562,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2050,864596.0169977051,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2024,31343560.84139215,833480765,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2025,32362499.701818544,856880406,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2026,33416545.097058844,880195698,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2027,34591138.72650513,907052461,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2028,35909317.72245619,940030093,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2029,37244340.28681818,974130978,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2030,38569004.74927932,1006770544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2031,39896145.97570131,1038446983,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2032,41273706.73634961,1068879545,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2033,42745107.31964717,1100351166,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2034,44233955.98638285,1133163533,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2035,45715179.67721196,1166065738,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2036,47169018.94098496,1198512079,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2037,48628736.06636648,1229591754,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2038,50143185.30996938,1259513454,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2039,51621185.028626,1288095694,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2040,53029328.14206984,1314802245,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2041,54375344.225247234,1340070793,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2042,55706509.78423646,1364308444,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2043,57089745.94457786,1388012651,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2044,58472456.79712513,1412570342,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2045,59827596.54900605,1438465667,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2046,61162516.01295203,1465282592,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2047,62522320.01792629,1493430544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2048,63949271.96424451,1521576477,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2049,65385052.04016972,1549275562,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2050,66810597.91734077,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2024,295723.04676638753,833480765,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2025,305332.8749961973,856880406,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2026,315401.15347700415,880195698,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2027,326473.2618639818,907052461,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2028,338598.54061254935,940030093,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2029,350946.39741985785,974130978,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2030,363422.9303706408,1006770544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2031,376585.5944787133,1038446983,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2032,391054.6195319533,1068879545,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2033,406590.39949404175,1100351166,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2034,422487.686653298,1133163533,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2035,438793.92614181567,1166065738,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2036,454988.781386199,1198512079,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2037,471498.4242636815,1229591754,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2038,488541.92707823456,1259513454,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2039,505058.3736844481,1288095694,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2040,521097.6743284704,1314802245,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2041,536427.686840066,1340070793,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2042,551878.9527769919,1364308444,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2043,568005.1488629447,1388012651,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2044,583361.4989130732,1412570342,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2045,597924.3210663161,1438465667,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2046,612106.0631453627,1465282592,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2047,627516.7612687207,1493430544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2048,645591.7408196337,1521576477,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2049,664102.2622170014,1549275562,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2050,681882.6948061091,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2024,192220286.44461745,833480765,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2025,198226395.8014845,856880406,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2026,204377265.23576888,880195698,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2027,211287307.43740955,907052461,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2028,219228093.1699233,940030093,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2029,227310981.72801533,974130978,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2030,235246186.17019352,1006770544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2031,243123456.51220825,1038446983,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2032,251138625.6504097,1068879545,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2033,259643103.8653589,1100351166,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2034,268317302.85151887,1133163533,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2035,276960045.5571694,1166065738,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2036,285451046.40583575,1198512079,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2037,293866883.73174965,1229591754,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2038,302435762.07987696,1259513454,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2039,310759690.7504565,1288095694,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2040,318657166.3846908,1314802245,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2041,326190779.5576245,1340070793,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2042,333589091.3182509,1364308444,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2043,341173033.59860605,1388012651,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2044,348811183.0168976,1412570342,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2045,356417562.74317163,1438465667,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2046,363996179.8304146,1465282592,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2047,371765171.2464924,1493430544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2048,379813846.6437914,1521576477,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2049,387873269.3487537,1549275562,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2050,395967646.3111851,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2024,15889.021340136029,833480765,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2025,16276.980269503898,856880406,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2026,16647.097274464184,880195698,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2027,17088.41907734794,907052461,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2028,17681.48731902673,940030093,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2029,18307.058060734715,974130978,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2030,18886.66762385994,1006770544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2031,19435.44608877524,1038446983,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2032,19923.873852774566,1068879545,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2033,20409.18399065204,1100351166,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2034,20934.87689172857,1133163533,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2035,21469.67552785755,1166065738,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2036,22001.29181428751,1198512079,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2037,22484.922116976748,1229591754,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2038,22906.227538703144,1259513454,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2039,23296.11442434768,1288095694,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2040,23651.33553346514,1314802245,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2041,23981.64962127668,1340070793,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2042,24281.86931362136,1364308444,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2043,24539.577212817618,1388012651,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2044,24822.363274894757,1412570342,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2045,25161.4567188403,1438465667,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2046,25540.95240905395,1465282592,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2047,25963.883739406927,1493430544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2048,26371.048696709884,1521576477,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2049,26760.0016911192,1549275562,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2050,27185.0603613408,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2024,527027.338122607,833480765,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2025,542009.7588993267,856880406,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2026,556994.0168530993,880195698,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2027,574126.7651836786,907052461,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2028,594922.7252611485,940030093,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2029,616395.7903506604,974130978,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2030,637035.9959004662,1006770544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2031,657315.4175446271,1038446983,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2032,677191.1373153365,1068879545,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2033,697870.6158460373,1100351166,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2034,719437.939927553,1133163533,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2035,741192.4765861131,1166065738,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2036,762696.5461010484,1198512079,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2037,783467.2466454671,1229591754,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2038,803617.301734568,1259513454,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2039,822914.3733999303,1288095694,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2040,841108.1451201981,1314802245,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2041,858349.5752631427,1340070793,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2042,875000.4572056426,1364308444,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2043,891360.6815675764,1388012651,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2044,907952.306297,1412570342,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2045,925144.567552906,1438465667,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2046,942808.0222644904,1465282592,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2047,961630.8976766076,1493430544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2048,981178.3456116708,1521576477,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2049,1000576.2757578158,1549275562,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2050,1020383.1065828524,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2024,258637.64694917423,833480765,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2025,267002.3002811819,856880406,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2026,275671.4549258249,880195698,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2027,285262.870526641,907052461,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2028,295942.0763343465,940030093,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2029,306775.5028373283,974130978,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2030,317571.4437509622,1006770544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2031,328634.22651760647,1038446983,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2032,340418.2537709167,1068879545,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2033,353057.1913653159,1100351166,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2034,365951.2667055393,1133163533,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2035,378974.8484339871,1166065738,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2036,391836.7816897781,1198512079,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2037,404805.0365097658,1229591754,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2038,418171.9728886109,1259513454,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2039,431181.38476132177,1288095694,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2040,443707.586413524,1314802245,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2041,455680.9147447961,1340070793,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2042,467598.2453376324,1364308444,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2043,479926.2349116654,1388012651,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2044,491931.76666508254,1412570342,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2045,503531.2161443832,1438465667,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2046,514915.2994166266,1465282592,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2047,526935.3950932361,1493430544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2048,540302.9936782259,1521576477,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2049,553875.658311016,1549275562,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2050,567143.4697170774,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2024,66089682.31689072,833480765,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2025,68074948.20420583,856880406,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2026,70067897.99085723,880195698,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2027,72321963.41537262,907052461,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2028,74992973.55046622,940030093,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2029,77714705.79854056,974130978,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2030,80333013.65509441,1006770544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2031,82875016.68761592,1038446983,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2032,85371431.3801199,1068879545,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2033,88009201.26365143,1100351166,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2034,90727754.452433,1133163533,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2035,93418170.97523785,1166065738,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2036,96057236.82323392,1198512079,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2037,98610156.79013065,1229591754,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2038,101142015.68743752,1259513454,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2039,103602137.1447722,1288095694,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2040,105918656.11677168,1314802245,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2041,108123866.33106768,1340070793,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2042,110238495.12011738,1364308444,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2043,112325626.76295742,1388012651,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2044,114472449.4315009,1412570342,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2045,116684594.38235404,1438465667,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2046,118934239.95999224,1465282592,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2047,121233957.68097717,1493430544,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2048,123500040.42571646,1521576477,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2049,125737838.16934058,1549275562,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2050,128054441.81533486,1578015467,Demographic_projection_UN_WPP2024,GLOBAL

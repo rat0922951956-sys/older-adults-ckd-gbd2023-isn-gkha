@@ -1,0 +1,19 @@
+location,sex,cause_short,measure_std,year,projected_cases,projected_pop,scenario,iso3
+Global,Both,All CKD,Deaths,2050,2340809.1133343545,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All CKD,Prevalence,2050,606534236.0460155,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Deaths,2050,200001.87145212232,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Glomerulonephritis,Prevalence,2050,15286685.55245478,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Deaths,2050,864596.0169977051,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Hypertensive nephropathy,Prevalence,2050,66810597.91734077,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Deaths,2050,681882.6948061091,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Other/unspecified CKD,Prevalence,2050,395967646.3111851,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Deaths,2050,27185.0603613408,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T1DM nephropathy,Prevalence,2050,1020383.1065828524,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Deaths,2050,567143.4697170774,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,T2DM nephropathy,Prevalence,2050,128054441.81533486,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+China,Both,All CKD,Deaths,2050,275598.6150918841,389677404,Demographic_projection_UN_WPP2024,CHN
+China,Both,All CKD,Prevalence,2050,125163098.70865571,389677404,Demographic_projection_UN_WPP2024,CHN
+India,Both,All CKD,Deaths,2050,168527.38928232944,246629256,Demographic_projection_UN_WPP2024,IND
+India,Both,All CKD,Prevalence,2050,100926900.10389891,246629256,Demographic_projection_UN_WPP2024,IND
+United States of America,Both,All CKD,Deaths,2050,265070.8167725592,88016548,Demographic_projection_UN_WPP2024,USA
+United States of America,Both,All CKD,Prevalence,2050,37572900.145691246,88016548,Demographic_projection_UN_WPP2024,USA
