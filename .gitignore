@@ -1,0 +1,15 @@
+/data/
+/shared_data/
+/outputs/figures/*.pdf
+/outputs/figures/Fig*
+/plotting/qa/
+/plotting/fig/
+/plotting/panels/
+/plotting/art/
+/plotting/books/
+/plotting/rlib/
+.Rhistory
+.RData
+.Rproj.user/
+.env*
+__pycache__/
